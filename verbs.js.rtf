@@ -1,0 +1,299 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2822
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 const verbs = [\
+\{tr:"Olmak",en:"Be",example:"I want to be a pilot."\},\
+\{tr:"Sahip olmak",en:"Have",example:"I have a car."\},\
+\{tr:"Yapmak",en:"Do",example:"I do my homework every day."\},\
+\{tr:"Demek",en:"Say",example:"She says hello."\},\
+\{tr:"Gitmek",en:"Go",example:"I go to school."\},\
+\{tr:"Almak",en:"Get",example:"I get a gift."\},\
+\{tr:"Bilmek",en:"Know",example:"I know the answer."\},\
+\{tr:"D\'fc\uc0\u351 \'fcnmek",en:"Think",example:"I think about you."\},\
+\{tr:"Sevmek",en:"Love",example:"I love music."\},\
+\{tr:"Vermek",en:"Give",example:"I give you a book."\},\
+\{tr:"Kullanmak",en:"Use",example:"I use my phone."\},\
+\{tr:"Bulmak",en:"Find",example:"I find my keys."\},\
+\{tr:"S\'f6ylemek",en:"Tell",example:"Tell me the truth."\},\
+\{tr:"\'c7al\uc0\u305 \u351 mak",en:"Work",example:"I work every day."\},\
+\{tr:"\'c7a\uc0\u287 \u305 rmak",en:"Call",example:"I call my friend."\},\
+\{tr:"Denemek",en:"Try",example:"I try new food."\},\
+\{tr:"Sormak",en:"Ask",example:"I ask a question."\},\
+\{tr:"\uc0\u304 htiya\'e7 duymak",en:"Need",example:"I need water."\},\
+\{tr:"Duymak",en:"Hear",example:"I hear music."\},\
+\{tr:"B\uc0\u305 rakmak",en:"Leave",example:"I leave home at 8."\},\
+\{tr:"Hissetmek",en:"Feel",example:"I feel happy."\},\
+\{tr:"B\uc0\u305 rakmak",en:"Let",example:"Let me help you."\},\
+\{tr:"Ba\uc0\u351 lamak",en:"Begin",example:"We begin class at 9."\},\
+\{tr:"Tutmak",en:"Keep",example:"I keep my promises."\},\
+\{tr:"Yazmak",en:"Write",example:"I write emails every day."\},\
+\{tr:"Durmak",en:"Stand",example:"I stand in the line."\},\
+\{tr:"Kaynaklanmak",en:"Happen",example:"Accidents happen."\},\
+\{tr:"Oturmak",en:"Sit",example:"I sit on the chair."\},\
+\{tr:"Konu\uc0\u351 mak",en:"Speak",example:"I speak English."\},\
+\{tr:"Ta\uc0\u351 \u305 mak",en:"Carry",example:"I carry the bag."\},\
+\{tr:"Kazanmak",en:"Win",example:"We win the game."\},\
+\{tr:"Kaybetmek",en:"Lose",example:"I lose my keys."\},\
+\{tr:"\'d6\uc0\u287 renmek",en:"Learn",example:"I learn English."\},\
+\{tr:"Se\'e7mek",en:"Choose",example:"I choose the blue one."\},\
+\{tr:"Anlamak",en:"Understand",example:"I understand the lesson."\},\
+\{tr:"G\'f6rmek",en:"See",example:"I see a bird."\},\
+\{tr:"Beklemek",en:"Wait",example:"I wait for you."\},\
+\{tr:"G\'f6stermek",en:"Show",example:"I show my photo."\},\
+\{tr:"\'c7\uc0\u305 kmak",en:"Leave",example:"I leave home at 8."\},\
+\{tr:"\'c7al\uc0\u305 \u351 t\u305 rmak",en:"Run",example:"I run every morning."\},\
+\{tr:"Yard\uc0\u305 m etmek",en:"Help",example:"I help my friend."\},\
+\{tr:"Oynamak",en:"Play",example:"I play football."\},\
+\{tr:"Ko\uc0\u351 mak",en:"Run",example:"I run fast."\},\
+\{tr:"D\'fc\uc0\u351 mek",en:"Fall",example:"I fall down."\},\
+\{tr:"Kapal\uc0\u305  olmak",en:"Close",example:"Please close the door."\},\
+\{tr:"A\'e7mak",en:"Open",example:"Open the window."\},\
+\{tr:"Satmak",en:"Sell",example:"I sell my bike."\},\
+\{tr:"Almak (sat\uc0\u305 n)",en:"Buy",example:"I buy a book."\},\
+\{tr:"D\'fc\uc0\u351 \'fcnmek",en:"Consider",example:"I consider this option."\},\
+\{tr:"Saklamak",en:"Hide",example:"I hide the key."\},\
+\{tr:"Yemek",en:"Eat",example:"I eat breakfast."\},\
+\{tr:"\uc0\u304 \'e7mek",en:"Drink",example:"I drink water."\},\
+\{tr:"Uyumak",en:"Sleep",example:"I sleep 8 hours."\},\
+\{tr:"Uyanmak",en:"Wake",example:"I wake up early."\},\
+\{tr:"Sevgi g\'f6stermek",en:"Like",example:"I like pizza."\},\
+\{tr:"Sevinmek",en:"Enjoy",example:"I enjoy music."\},\
+\{tr:"Resim yapmak",en:"Draw",example:"I draw a picture."\},\
+\{tr:"Y\'fczmek",en:"Swim",example:"I swim in the pool."\},\
+\{tr:"U\'e7mak",en:"Fly",example:"Birds fly in the sky."\},\
+\{tr:"S\'fcrmek",en:"Drive",example:"I drive to work."\},\
+\{tr:"Ta\uc0\u351 \u305 mak",en:"Bring",example:"I bring gifts."\},\
+\{tr:"Kapatmak",en:"Turn off",example:"Turn off the light."\},\
+\{tr:"A\'e7mak",en:"Turn on",example:"Turn on the TV."\},\
+\{tr:"Yazmak",en:"Type",example:"I type a message."\},\
+\{tr:"Aramak",en:"Call",example:"I call my mom."\},\
+\{tr:"Dinlemek",en:"Listen",example:"I listen to music."\},\
+\{tr:"\uc0\u304 zlemek",en:"Watch",example:"I watch a movie."\},\
+\{tr:"Konu\uc0\u351 mak",en:"Talk",example:"I talk to my friend."\},\
+\{tr:"Beklemek",en:"Stay",example:"I stay at home."\},\
+\{tr:"\uc0\u304 lerlemek",en:"Move",example:"I move forward."\},\
+\{tr:"S\'fcrd\'fcrmek",en:"Continue",example:"Continue reading."\},\
+\{tr:"Yapmak",en:"Make",example:"I make dinner."\},\
+\{tr:"Oturmak",en:"Sit down",example:"Sit down please."\},\
+\{tr:"A\'e7\uc0\u305 klamak",en:"Explain",example:"I explain the lesson."\},\
+\{tr:"\'d6zlemek",en:"Miss",example:"I miss my family."\},\
+\{tr:"Kapatmak",en:"Shut",example:"Shut the door."\},\
+\{tr:"Beklemek",en:"Expect",example:"I expect you soon."\},\
+\{tr:"Dikkat etmek",en:"Watch out",example:"Watch out for cars."\},\
+\{tr:"Uygulamak",en:"Apply",example:"I apply for the job."\},\
+\{tr:"\'d6demek",en:"Pay",example:"I pay the bill."\},\
+\{tr:"\'c7izmek",en:"Sketch",example:"I sketch the house."\},\
+\{tr:"Ko\uc0\u351 mak",en:"Chase",example:"I chase the ball."\},\
+\{tr:"Ara\uc0\u351 t\u305 rmak",en:"Research",example:"I research the topic."\},\
+\{tr:"Tavsiye etmek",en:"Advise",example:"I advise you to study."\},\
+\{tr:"Hissetmek",en:"Sense",example:"I sense danger."\},\
+\{tr:"\'d6z\'fcr dilemek",en:"Apologize",example:"I apologize for being late."\},\
+\{tr:"G\'f6nderme",en:"Send",example:"I send a message."\},\
+\{tr:"Almak",en:"Receive",example:"I receive a gift."\},\
+\{tr:"A\'e7mak",en:"Unlock",example:"I unlock the door."\},\
+\{tr:"Kapatmak",en:"Lock",example:"I lock the door."\},\
+\{tr:"Hissetmek",en:"Touch",example:"I touch the table."\},\
+\{tr:"Se\'e7mek",en:"Pick",example:"Pick a card."\},\
+\{tr:"Toplamak",en:"Collect",example:"I collect stamps."\},\
+\{tr:"\uc0\u304 ncelemek",en:"Review",example:"I review my notes."\},\
+\{tr:"Karar vermek",en:"Decide",example:"I decide to go."\},\
+\{tr:"Davet etmek",en:"Invite",example:"I invite my friends."\},\
+\{tr:"Tart\uc0\u305 \u351 mak",en:"Discuss",example:"We discuss the plan."\},\
+\{tr:"S\'fcrd\'fcrmek",en:"Maintain",example:"I maintain my bike."\},\
+\{tr:"Korumak",en:"Protect",example:"I protect the environment."\},\
+\{tr:"\'c7ekmek",en:"Pull",example:"Pull the rope."\},\
+\{tr:"\uc0\u304 tmek",en:"Push",example:"Push the door."\},\
+\{tr:"G\'f6rebilmek",en:"Observe",example:"I observe the stars."\},\
+\{tr:"Hareket etmek",en:"Act",example:"I act quickly."\},\
+\{tr:"Denelemek",en:"Test",example:"I test the program."\},\
+\{tr:"Kurmak",en:"Set",example:"I set the table."\},\
+\{tr:"\uc0\u304 fade etmek",en:"Express",example:"I express my feelings."\},\
+\{tr:"\'d6\uc0\u287 retmek",en:"Teach",example:"I teach English."\},\
+\{tr:"\'d6\uc0\u287 renmek",en:"Study",example:"I study English."\},\
+\{tr:"Uygulamak",en:"Practice",example:"I practice daily."\},\
+\{tr:"Ba\uc0\u351 armak",en:"Achieve",example:"I achieve my goals."\},\
+\{tr:"Kazanmak",en:"Earn",example:"I earn money."\},\
+\{tr:"Harcamak",en:"Spend",example:"I spend time."\},\
+\{tr:"Anlatmak",en:"Describe",example:"I describe my day."\},\
+\{tr:"G\'f6stermek",en:"Demonstrate",example:"I demonstrate the technique."\},\
+\{tr:"\uc0\u304 lerlemek",en:"Advance",example:"I advance slowly."\},\
+\{tr:"Kapatmak",en:"Close down",example:"We close down the shop."\},\
+\{tr:"Kat\uc0\u305 lmak",en:"Join",example:"I join the team."\},\
+\{tr:"\'d6zelle\uc0\u351 tirmek",en:"Customize",example:"I customize my phone."\},\
+\{tr:"Dola\uc0\u351 mak",en:"Stroll",example:"I stroll in the park."\},\
+\{tr:"\uc0\u304 kna etmek",en:"Convince",example:"I convince my friend."\},\
+\{tr:"Kapatmak",en:"Turn off",example:"Turn off the light."\},\
+\{tr:"Ba\uc0\u351 latmak",en:"Launch",example:"I launch the app."\},\
+\{tr:"\'c7ekmek",en:"Attract",example:"I attract attention."\},\
+\{tr:"\'dcretmek",en:"Produce",example:"Factories produce goods."\},\
+\{tr:"T\'fcketmek",en:"Consume",example:"I consume water."\},\
+\{tr:"Aramak",en:"Search",example:"I search for my keys."\},\
+\{tr:"Kurmak",en:"Build",example:"I build a house."\},\
+\{tr:"K\uc0\u305 rmak",en:"Break",example:"I break the glass."\},\
+\{tr:"Tamir etmek",en:"Repair",example:"I repair my bike."\},\
+\{tr:"Ta\uc0\u351 \u305 mak",en:"Transport",example:"We transport goods."\},\
+\{tr:"Yolculuk yapmak",en:"Travel",example:"I travel every summer."\},\
+\{tr:"Ke\uc0\u351 fetmek",en:"Discover",example:"I discover new places."\},\
+\{tr:"G\'f6rmek",en:"Notice",example:"I notice the mistake."\},\
+\{tr:"Katmak",en:"Include",example:"Include me in the plan."\},\
+\{tr:"Ay\uc0\u305 rmak",en:"Separate",example:"I separate the clothes."\},\
+\{tr:"B\'f6lmek",en:"Divide",example:"Divide the cake."\},\
+\{tr:"Toplamak",en:"Gather",example:"I gather information."\},\
+\{tr:"Fark etmek",en:"Recognize",example:"I recognize her face."\},\
+\{tr:"\uc0\u304 mzalamak",en:"Sign",example:"I sign the document."\},\
+\{tr:"Tart\uc0\u305 \u351 mak",en:"Argue",example:"We argue about politics."\},\
+\{tr:"Kahkaha atmak",en:"Laugh",example:"I laugh at jokes."\},\
+\{tr:"A\uc0\u287 lamak",en:"Cry",example:"I cry at sad movies."\},\
+\{tr:"Uyanmak",en:"Rise",example:"I rise early."\},\
+\{tr:"Yapmak",en:"Perform",example:"I perform on stage."\},\
+\{tr:"Haz\uc0\u305 rlamak",en:"Prepare",example:"I prepare lunch."\},\
+\{tr:"Tartmak",en:"Weigh",example:"I weigh the package."\},\
+\{tr:"Se\'e7mek",en:"Select",example:"Select the best option."\},\
+\{tr:"\'d6l\'e7mek",en:"Measure",example:"I measure the room."\},\
+\{tr:"Tad\uc0\u305 n\u305  \'e7\u305 karmak",en:"Appreciate",example:"I appreciate your help."\},\
+\{tr:"Tan\uc0\u305 mlamak",en:"Identify",example:"I identify the problem."\},\
+\{tr:"G\'f6rmek",en:"Spot",example:"I spot a mistake."\},\
+\{tr:"Denemek",en:"Attempt",example:"I attempt to solve it."\},\
+\{tr:"\uc0\u304 stemek",en:"Wish",example:"I wish you luck."\},\
+\{tr:"Sormak",en:"Inquire",example:"I inquire about the job."\},\
+\{tr:"Y\'f6nlendirmek",en:"Guide",example:"I guide the tourists."\},\
+\{tr:"Korumak",en:"Guard",example:"I guard the door."\},\
+\{tr:"\uc0\u304 zlemek",en:"Monitor",example:"I monitor the system."\},\
+\{tr:"De\uc0\u287 i\u351 tirmek",en:"Alter",example:"I alter the plan."\},\
+\{tr:"Reddetmek",en:"Refuse",example:"I refuse the offer."\},\
+\{tr:"Kabul etmek",en:"Accept",example:"I accept the invitation."\},\
+\{tr:"Planlamak",en:"Plan",example:"I plan my day."\},\
+\{tr:"\'d6nermek",en:"Suggest",example:"I suggest a solution."\},\
+\{tr:"Takip etmek",en:"Follow",example:"I follow the rules."\},\
+\{tr:"Denemek",en:"Experiment",example:"I experiment in the lab."\},\
+\{tr:"Yapmak",en:"Execute",example:"I execute the plan."\},\
+\{tr:"Ba\uc0\u351 armak",en:"Succeed",example:"I succeed in the task."\},\
+\{tr:"Kaydetmek",en:"Record",example:"I record the video."\},\
+\{tr:"Kopyalamak",en:"Copy",example:"I copy the text."\},\
+\{tr:"Silmek",en:"Delete",example:"I delete the file."\},\
+\{tr:"Yenilemek",en:"Refresh",example:"Refresh the page."\},\
+\{tr:"Ara\uc0\u351 t\u305 rmak",en:"Investigate",example:"I investigate the case."\},\
+\{tr:"Geli\uc0\u351 tirmek",en:"Develop",example:"I develop a website."\},\
+\{tr:"D\'fczeltmek",en:"Correct",example:"I correct the mistakes."\},\
+\{tr:"Tespit etmek",en:"Detect",example:"I detect a problem."\},\
+\{tr:"D\'fc\uc0\u351 \'fcnmek",en:"Contemplate",example:"I contemplate life."\},\
+\{tr:"Korumak",en:"Safeguard",example:"I safeguard my data."\},\
+\{tr:"Hesaplamak",en:"Calculate",example:"I calculate the total."\},\
+\{tr:"Ba\uc0\u351 lamak",en:"Commence",example:"We commence the meeting."\},\
+\{tr:"G\'f6stermek",en:"Illustrate",example:"I illustrate the example."\},\
+\{tr:"\uc0\u304 lerlemek",en:"Progress",example:"I progress slowly."\},\
+\{tr:"Yar\uc0\u305 \u351 mak",en:"Compete",example:"I compete in the race."\},\
+\{tr:"Ba\uc0\u351 lamak",en:"Initiate",example:"I initiate the project."\},\
+\{tr:"Durdurmak",en:"Stop",example:"Stop the car."\},\
+\{tr:"S\'fcrd\'fcrmek",en:"Continue",example:"Continue your work."\},\
+\{tr:"Hissetmek",en:"Experience",example:"I experience joy."\},\
+\{tr:"Plan yapmak",en:"Organize",example:"I organize my desk."\},\
+\{tr:"\'d6\uc0\u287 retmek",en:"Instruct",example:"I instruct the students."\},\
+\{tr:"Y\'f6netmek",en:"Manage",example:"I manage the project."\},\
+\{tr:"Takip etmek",en:"Observe",example:"I observe the process."\},\
+\{tr:"Uygulamak",en:"Implement",example:"I implement the plan."\},\
+\{tr:"D\'fc\uc0\u351 \'fcnmek",en:"Reflect",example:"I reflect on the day."\},\
+\{tr:"Kontrol etmek",en:"Check",example:"I check my email."\},\
+\{tr:"Aramak",en:"Look for",example:"I look for my keys."\},\
+\{tr:"\uc0\u304 mzalamak",en:"Authorize",example:"I authorize the payment."\},\
+\{tr:"G\'f6rmek",en:"View",example:"I view the document."\},\
+\{tr:"Se\'e7mek",en:"Opt",example:"I opt for the blue one."\},\
+\{tr:"Tahmin etmek",en:"Predict",example:"I predict the outcome."\},\
+\{tr:"G\'f6zlemlemek",en:"Examine",example:"I examine the evidence."\},\
+\{tr:"Katk\uc0\u305 da bulunmak",en:"Contribute",example:"I contribute to the team."\},\
+\{tr:"Y\'f6nlendirmek",en:"Direct",example:"I direct the traffic."\},\
+\{tr:"G\'f6stermek",en:"Present",example:"I present my idea."\},\
+\{tr:"Kar\uc0\u351 \u305 la\u351 t\u305 rmak",en:"Compare",example:"I compare the results."\},\
+\{tr:"Tartmak",en:"Assess",example:"I assess the situation."\},\
+\{tr:"Geli\uc0\u351 tirmek",en:"Enhance",example:"I enhance my skills."\},\
+\{tr:"Tart\uc0\u305 \u351 mak",en:"Debate",example:"We debate the topic."\},\
+\{tr:"Kat\uc0\u305 lmak",en:"Participate",example:"I participate in class."\},\
+\{tr:"D\'fc\uc0\u351 \'fcnmek",en:"Consider",example:"I consider the options."\},\
+\{tr:"Ara\uc0\u351 t\u305 rmak",en:"Explore",example:"I explore new ideas."\},\
+\{tr:"Tan\uc0\u305 mak",en:"Recognize",example:"I recognize my friend."\},\
+\{tr:"Yapmak",en:"Execute",example:"I execute the plan."\},\
+\{tr:"Planlamak",en:"Schedule",example:"I schedule the meeting."\},\
+\{tr:"Kurmak",en:"Organize",example:"I organize an event."\},\
+\{tr:"\uc0\u304 zlemek",en:"Track",example:"I track the shipment."\},\
+\{tr:"Kontrol etmek",en:"Supervise",example:"I supervise the work."\},\
+\{tr:"Hissetmek",en:"Perceive",example:"I perceive a change."\},\
+\{tr:"Tan\uc0\u305 mlamak",en:"Define",example:"I define the rules."\},\
+\{tr:"D\'fczeltmek",en:"Amend",example:"I amend the document."\},\
+\{tr:"Yenilemek",en:"Update",example:"I update my profile."\},\
+\{tr:"Test etmek",en:"Examine",example:"I examine the experiment."\},\
+\{tr:"Geli\uc0\u351 tirmek",en:"Refine",example:"I refine my skills."\},\
+\{tr:"Tahmin etmek",en:"Estimate",example:"I estimate the cost."\},\
+\{tr:"Tahmin etmek",en:"Forecast",example:"I forecast the weather."\},\
+\{tr:"Takip etmek",en:"Monitor",example:"I monitor the progress."\},\
+\{tr:"Denemek",en:"Attempt",example:"I attempt a solution."\},\
+\{tr:"Tespit etmek",en:"Identify",example:"I identify the problem."\},\
+\{tr:"D\'fczeltmek",en:"Rectify",example:"I rectify the error."\},\
+\{tr:"Karar vermek",en:"Determine",example:"I determine the best option."\},\
+\{tr:"Yapmak",en:"Accomplish",example:"I accomplish my goals."\},\
+\{tr:"Ba\uc0\u351 armak",en:"Fulfill",example:"I fulfill my dreams."\},\
+\{tr:"Katk\uc0\u305 da bulunmak",en:"Aid",example:"I aid the community."\},\
+\{tr:"Desteklemek",en:"Support",example:"I support my friends."\},\
+\{tr:"Korumak",en:"Defend",example:"I defend my ideas."\},\
+\{tr:"Durdurmak",en:"Halt",example:"I halt the process."\},\
+\{tr:"Kurmak",en:"Establish",example:"I establish a company."\},\
+\{tr:"Ba\uc0\u351 latmak",en:"Initiate",example:"I initiate the project."\},\
+\{tr:"Y\'f6netmek",en:"Oversee",example:"I oversee the operation."\},\
+\{tr:"Sorumlu olmak",en:"Handle",example:"I handle the task."\},\
+\{tr:"Denetlemek",en:"Inspect",example:"I inspect the room."\},\
+\{tr:"Kontrol etmek",en:"Verify",example:"I verify the results."\},\
+\{tr:"Y\'f6nlendirmek",en:"Lead",example:"I lead the team."\},\
+\{tr:"\'d6\uc0\u287 retmek",en:"Coach",example:"I coach the players."\},\
+\{tr:"Yard\uc0\u305 m etmek",en:"Assist",example:"I assist the teacher."\},\
+\{tr:"\uc0\u304 yile\u351 tirmek",en:"Improve",example:"I improve my skills."\},\
+\{tr:"Geli\uc0\u351 tirmek",en:"Upgrade",example:"I upgrade my computer."\},\
+\{tr:"Dikkat etmek",en:"Mind",example:"Mind the gap."\},\
+\{tr:"G\'f6rmek",en:"Observe",example:"I observe the birds."\},\
+\{tr:"Takip etmek",en:"Follow up",example:"I follow up with the client."\},\
+\{tr:"Sorgulamak",en:"Question",example:"I question the plan."\},\
+\{tr:"De\uc0\u287 i\u351 tirmek",en:"Modify",example:"I modify the document."\},\
+\{tr:"Geli\uc0\u351 tirmek",en:"Enhance",example:"I enhance the product."\},\
+\{tr:"\uc0\u304 yile\u351 tirmek",en:"Refurbish",example:"I refurbish the house."\},\
+\{tr:"Tartmak",en:"Evaluate",example:"I evaluate the options."\},\
+\{tr:"Denemek",en:"Experiment",example:"I experiment with ideas."\},\
+\{tr:"G\'f6zlemlemek",en:"Scrutinize",example:"I scrutinize the data."\},\
+\{tr:"Test etmek",en:"Trial",example:"I trial the software."\},\
+\{tr:"Planlamak",en:"Map out",example:"I map out my strategy."\},\
+\{tr:"Yapmak",en:"Implement",example:"I implement the changes."\},\
+\{tr:"Takip etmek",en:"Trace",example:"I trace the route."\},\
+\{tr:"D\'fczenlemek",en:"Arrange",example:"I arrange the files."\},\
+\{tr:"Kat\uc0\u305 lmak",en:"Engage",example:"I engage in discussion."\},\
+\{tr:"\uc0\u304 letmek",en:"Convey",example:"I convey my message."\},\
+\{tr:"\uc0\u304 fade etmek",en:"Articulate",example:"I articulate my opinion."\},\
+\{tr:"Planlamak",en:"Design",example:"I design a plan."\},\
+\{tr:"Haz\uc0\u305 rlamak",en:"Draft",example:"I draft a letter."\},\
+\{tr:"\uc0\u304 ncelemek",en:"Review",example:"I review the proposal."\},\
+\{tr:"Tahmin etmek",en:"Speculate",example:"I speculate on the outcome."\},\
+\{tr:"Yapmak",en:"Execute",example:"I execute the task."\},\
+\{tr:"Durdurmak",en:"Cease",example:"I cease the action."\},\
+\{tr:"Ba\uc0\u351 armak",en:"Triumph",example:"I triumph over obstacles."\},\
+\{tr:"Geli\uc0\u351 tirmek",en:"Boost",example:"I boost my confidence."\},\
+\{tr:"Desteklemek",en:"Encourage",example:"I encourage my friends."\},\
+\{tr:"Yapmak",en:"Generate",example:"I generate ideas."\},\
+\{tr:"Kat\uc0\u305 lmak",en:"Participate",example:"I participate in events."\},\
+\{tr:"G\'f6stermek",en:"Demonstrate",example:"I demonstrate the skill."\},\
+\{tr:"Y\'f6netmek",en:"Conduct",example:"I conduct the meeting."\},\
+\{tr:"Denetlemek",en:"Oversee",example:"I oversee the project."\},\
+\{tr:"Kurmak",en:"Found",example:"I found a company."\},\
+\{tr:"Ba\uc0\u351 latmak",en:"Kick off",example:"I kick off the campaign."\},\
+\{tr:"Y\'f6nlendirmek",en:"Channel",example:"I channel the resources."\},\
+\{tr:"\uc0\u304 fade etmek",en:"Manifest",example:"I manifest my intentions."\},\
+\{tr:"Kontrol etmek",en:"Administer",example:"I administer the program."\},\
+\{tr:"\uc0\u304 yile\u351 tirmek",en:"Refine",example:"I refine the process."\},\
+\{tr:"\'d6\uc0\u287 renmek",en:"Acquire",example:"I acquire knowledge."\},\
+\{tr:"Denemek",en:"Test out",example:"I test out the new system."\},\
+\{tr:"Haz\uc0\u305 rlamak",en:"Prepare",example:"I prepare the report."\},\
+\{tr:"\uc0\u304 zlemek",en:"Supervise",example:"I supervise the team."\},\
+\{tr:"Geli\uc0\u351 tirmek",en:"Enhance",example:"I enhance the workflow."\},\
+\{tr:"Planlamak",en:"Strategize",example:"I strategize my goals."\},\
+\{tr:"Yapmak",en:"Execute",example:"I execute the plan successfully."\}\
+];\
+}

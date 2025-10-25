@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>U500EnglishVerbs</title>
+<style>
+body { margin:0; font-family:Arial,sans-serif; background:#121212; color:#fff; text-align:center; padding:10px; }
+h1 { margin-bottom:20px; }
+.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(120px,1fr)); gap:10px; }
+.verb-btn { background:#1abc9c; border:none; border-radius:8px; padding:15px; color:#fff; font-size:16px; cursor:pointer; min-height:60px; transition:all 0.2s ease; }
+.verb-btn:hover { background:#16a085; }
+.example { font-size:14px; margin-top:5px; display:none; color:#f1c40f; }
+</style>
+</head>
+<body>
+<h1>U500EnglishVerbs</h1>
+<p>Butona dokun → İngilizce ve örnek cümle görünsün</p>
+<div class="grid" id="verbList"></div>
+
+<script src="data/verbs.js"></script>
+<script>
+const container = document.getElementById("verbList");
+verbs.forEach(v => {
+    const btn = document.createElement("button");
+    btn.className = "verb-btn";
+    btn.textContent = v.tr;
+
+    const ex = document.createElement("div");
+    ex.className = "example";
+    ex.textContent = `${v.en} → ${v.example}`;
+
+    btn.addEventListener("click", () => {
+        if(btn.textContent === v.tr){ btn.textContent=v.en; ex.style.display="block"; }
+        else{ btn.textContent=v.tr; ex.style.display="none"; }
+    });
+
+    container.appendChild(btn);
+    container.appendChild(ex);
+});
+</script>
+</body>
+</html>
